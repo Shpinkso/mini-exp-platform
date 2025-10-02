@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+models/*.joblib
+.env
+# macOS/VSCode noise
+.DS_Store
+.vscode/
